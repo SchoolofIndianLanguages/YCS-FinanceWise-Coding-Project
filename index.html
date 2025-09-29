@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceWise - Youth Financial Literacy Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/memory.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-coins brand-icon"></i>
+                <span class="brand-text">FinanceWise</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#learn" class="nav-link">Learn</a>
+                <a href="#simulator" class="nav-link">Simulator</a>
+                <a href="#calculators" class="nav-link">Calculators</a>
+                <a href="#resources" class="nav-link">Resources</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="login-btn" id="login-btn">Login</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1 class="hero-title">Master Your <span class="gradient-text">Financial Future</span></h1>
+                <p class="hero-subtitle">Learn, practice, and excel in financial literacy through gamified experiences and interactive learning</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="get-started">Get Started Free</button>
+                    <button class="btn btn-secondary" id="explore-features">
+                        <i class="fas fa-compass"></i>
+                        Explore Features
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left">
+                <div class="floating-cards">
+                    <div class="card card-1">
+                        <i class="fas fa-piggy-bank"></i>
+                        <span>Smart Saving</span>
+                    </div>
+                    <div class="card card-2">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Investment Tracking</span>
+                    </div>
+                    <div class="card card-3">
+                        <i class="fas fa-coins"></i>
+                        <span>Budget Planning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Modules Section -->
+    <section id="learn" class="learning-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Interactive Learning Modules</h2>
+                <p>Master financial concepts through gamified, bite-sized lessons</p>
+            </div>
+            <div class="modules-grid">
+                <div class="module-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="module-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Budgeting Basics</h3>
+                    <p>Learn to create and manage budgets with interactive tools</p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                    <button class="module-btn">Start Learning</button>
+                </div>
+                <div class="module-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="module-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Smart Saving</h3>
+                    <p>Discover saving strategies and compound interest magic</p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                    <button class="module-btn">Start Learning</button>
+                </div>
+                <div class="module-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="module-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Investment Fundamentals</h3>
+                    <p>Understand stocks, bonds, and diversification principles</p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                    <button class="module-btn">Start Learning</button>
+                </div>
+                <div class="module-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="module-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Credit & Debt</h3>
+                    <p>Master credit scores, loans, and debt management</p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                    <button class="module-btn">Start Module</button>
+                </div>
+                <div class="module-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="module-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>Financial Planning</h3>
+                    <p>Set and achieve your long-term financial goals</p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                    <button class="module-btn">Start Module</button>
+                </div>
+                <div class="module-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="module-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Money Psychology</h3>
+                    <p>Understand your relationship with money and spending habits</p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                    <button class="module-btn">Start Module</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Simulator Section -->
+    <section id="simulator" class="simulator-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Virtual Investment Simulator</h2>
+                <p>Practice investing with virtual money and real market data</p>
+            </div>
+            <div class="simulator-container">
+                <div class="simulator-panel" data-aos="fade-right">
+                    <div class="portfolio-summary">
+                        <h3>Your Portfolio</h3>
+                        <div class="portfolio-value">
+                            <span class="value">$0.00</span>
+                            <span class="change neutral">$0.00 (0.00%)</span>
+                        </div>
+                        <div class="portfolio-chart">
+                            <canvas id="portfolioChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="holdings">
+                        <h4>Current Holdings</h4>
+                        <div class="holding-item">
+                            <span class="symbol">AAPL</span>
+                            <span class="shares">10 shares</span>
+                            <span class="value">$1,750.50</span>
+                            <span class="change positive">+2.1%</span>
+                        </div>
+                        <div class="holding-item">
+                            <span class="symbol">GOOGL</span>
+                            <span class="shares">5 shares</span>
+                            <span class="value">$675.25</span>
+                            <span class="change negative">-0.8%</span>
+                        </div>
+                        <div class="holding-item">
+                            <span class="symbol">TSLA</span>
+                            <span class="shares">8 shares</span>
+                            <span class="value">$2,040.00</span>
+                            <span class="change positive">+3.2%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trading-panel" data-aos="fade-left">
+                    <div class="stock-search">
+                        <input type="text" placeholder="Search stocks..." id="stock-search">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="stock-info">
+                        <div class="stock-header">
+                            <h3>Apple Inc. (AAPL)</h3>
+                            <span class="stock-price">$175.05</span>
+                            <span class="stock-change positive">+$3.75 (2.19%)</span>
+                        </div>
+                        <div class="stock-chart">
+                            <canvas id="stockChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="trade-form">
+                        <div class="trade-tabs">
+                            <button class="tab-btn active" data-tab="buy">Buy</button>
+                            <button class="tab-btn" data-tab="sell">Sell</button>
+                        </div>
+                        <div class="trade-inputs">
+                            <input type="number" placeholder="Number of shares" id="shares-input">
+                            <div class="estimated-cost">
+                                <span>Estimated Cost: $0.00</span>
+                            </div>
+                            <button class="trade-btn">Place Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Calculators Section -->
+    <section id="calculators" class="calculators-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Financial Calculators</h2>
+                <p>Practical tools to help you make smart financial decisions</p>
+            </div>
+            <div class="calculators-grid">
+                <div class="calculator-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="calculator-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Savings Calculator</h3>
+                    <p>Calculate how much your savings will grow over time</p>
+                    <div class="calculator-form">
+                        <div class="input-group">
+                            <label>Initial Amount ($)</label>
+                            <input type="number" id="savings-initial" placeholder="1000" value="1000">
+                        </div>
+                        <div class="input-group">
+                            <label>Monthly Contribution ($)</label>
+                            <input type="number" id="savings-monthly" placeholder="100" value="100">
+                        </div>
+                        <div class="input-group">
+                            <label>Interest Rate (%)</label>
+                            <input type="number" id="savings-rate" placeholder="3" value="3" step="0.1">
+                        </div>
+                        <div class="input-group">
+                            <label>Time Period (years)</label>
+                            <input type="number" id="savings-years" placeholder="5" value="5">
+                        </div>
+                        <button class="calculate-btn" onclick="calculateSavings()">Calculate</button>
+                        <div class="result" id="savings-result">
+                            <strong>Total Savings: $7,442</strong>
+                            <small>Interest Earned: $1,442</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calculator-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="calculator-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>Loan Calculator</h3>
+                    <p>Calculate monthly payments and total interest for loans</p>
+                    <div class="calculator-form">
+                        <div class="input-group">
+                            <label>Loan Amount ($)</label>
+                            <input type="number" id="loan-amount" placeholder="10000" value="10000">
+                        </div>
+                        <div class="input-group">
+                            <label>Interest Rate (%)</label>
+                            <input type="number" id="loan-rate" placeholder="5" value="5" step="0.1">
+                        </div>
+                        <div class="input-group">
+                            <label>Loan Term (years)</label>
+                            <input type="number" id="loan-years" placeholder="3" value="3">
+                        </div>
+                        <button class="calculate-btn" onclick="calculateLoan()">Calculate</button>
+                        <div class="result" id="loan-result">
+                            <strong>Monthly Payment: $299</strong>
+                            <small>Total Interest: $784</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calculator-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="calculator-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Investment Calculator</h3>
+                    <p>See how compound interest grows your investments</p>
+                    <div class="calculator-form">
+                        <div class="input-group">
+                            <label>Initial Investment ($)</label>
+                            <input type="number" id="investment-initial" placeholder="1000" value="1000">
+                        </div>
+                        <div class="input-group">
+                            <label>Monthly Investment ($)</label>
+                            <input type="number" id="investment-monthly" placeholder="200" value="200">
+                        </div>
+                        <div class="input-group">
+                            <label>Expected Return (%)</label>
+                            <input type="number" id="investment-return" placeholder="7" value="7" step="0.1">
+                        </div>
+                        <div class="input-group">
+                            <label>Time Period (years)</label>
+                            <input type="number" id="investment-years" placeholder="10" value="10">
+                        </div>
+                        <button class="calculate-btn" onclick="calculateInvestment()">Calculate</button>
+                        <div class="result" id="investment-result">
+                            <strong>Future Value: $35,984</strong>
+                            <small>Total Gain: $10,984</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calculator-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="calculator-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Budget Calculator</h3>
+                    <p>Plan your monthly budget and track expenses</p>
+                    <div class="calculator-form">
+                        <div class="input-group">
+                            <label>Monthly Income ($)</label>
+                            <input type="number" id="budget-income" placeholder="3000" value="3000">
+                        </div>
+                        <div class="input-group">
+                            <label>Fixed Expenses ($)</label>
+                            <input type="number" id="budget-fixed" placeholder="1500" value="1500">
+                        </div>
+                        <div class="input-group">
+                            <label>Variable Expenses ($)</label>
+                            <input type="number" id="budget-variable" placeholder="800" value="800">
+                        </div>
+                        <button class="calculate-btn" onclick="calculateBudget()">Calculate</button>
+                        <div class="result" id="budget-result">
+                            <strong>Remaining: $700</strong>
+                            <small>Available for savings/goals</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Financial Resources & Tips</h2>
+                <p>Essential knowledge and tools for your financial journey</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="resource-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Money-Saving Tips</h3>
+                    <div class="tips-list">
+                        <div class="tip-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Use the 24-hour rule before making purchases</span>
+                        </div>
+                        <div class="tip-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Automate your savings to pay yourself first</span>
+                        </div>
+                        <div class="tip-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Track your spending for at least one month</span>
+                        </div>
+                        <div class="tip-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Use apps to find better deals and cashback</span>
+                        </div>
+                        <div class="tip-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cook at home instead of eating out frequently</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="resource-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="resource-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Budget Breakdown</h3>
+                    <div class="budget-visual">
+                        <div class="budget-item">
+                            <div class="budget-bar">
+                                <div class="budget-fill needs" style="width: 50%"></div>
+                            </div>
+                            <div class="budget-label">
+                                <span class="category">Needs</span>
+                                <span class="percentage">50%</span>
+                            </div>
+                            <div class="budget-examples">Housing, Food, Transportation, Utilities</div>
+                        </div>
+                        <div class="budget-item">
+                            <div class="budget-bar">
+                                <div class="budget-fill wants" style="width: 30%"></div>
+                            </div>
+                            <div class="budget-label">
+                                <span class="category">Wants</span>
+                                <span class="percentage">30%</span>
+                            </div>
+                            <div class="budget-examples">Entertainment, Dining Out, Hobbies, Shopping</div>
+                        </div>
+                        <div class="budget-item">
+                            <div class="budget-bar">
+                                <div class="budget-fill savings" style="width: 20%"></div>
+                            </div>
+                            <div class="budget-label">
+                                <span class="category">Savings</span>
+                                <span class="percentage">20%</span>
+                            </div>
+                            <div class="budget-examples">Emergency Fund, Investments, Future Goals</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="resource-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="resource-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Investment Basics</h3>
+                    <div class="investment-guide">
+                        <div class="investment-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Start Small</h4>
+                                <p>Begin with what you can afford to lose. Even $25/month makes a difference over time.</p>
+                            </div>
+                        </div>
+                        <div class="investment-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Diversify</h4>
+                                <p>Don't put all eggs in one basket. Spread investments across different asset types.</p>
+                            </div>
+                        </div>
+                        <div class="investment-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Think Long-term</h4>
+                                <p>Time in the market beats timing the market. Stay invested for the long haul.</p>
+                            </div>
+                        </div>
+                        <div class="investment-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Keep Learning</h4>
+                                <p>Stay informed about your investments and financial markets. Knowledge is power.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="resource-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="resource-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Financial Safety</h3>
+                    <div class="safety-checklist">
+                        <div class="safety-item">
+                            <i class="fas fa-lock"></i>
+                            <div class="safety-content">
+                                <h4>Protect Your Information</h4>
+                                <p>Never share passwords, PINs, or account details. Use secure networks for online banking.</p>
+                            </div>
+                        </div>
+                        <div class="safety-item">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <div class="safety-content">
+                                <h4>Avoid Scams</h4>
+                                <p>Be wary of "get rich quick" schemes, unsolicited investment advice, or requests for money.</p>
+                            </div>
+                        </div>
+                        <div class="safety-item">
+                            <i class="fas fa-credit-card"></i>
+                            <div class="safety-content">
+                                <h4>Monitor Your Accounts</h4>
+                                <p>Check statements regularly and report suspicious activity immediately.</p>
+                            </div>
+                        </div>
+                        <div class="safety-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="safety-content">
+                                <h4>Educate Yourself</h4>
+                                <p>Learn about financial products before investing. If it sounds too good to be true, it probably is.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <i class="fas fa-coins brand-icon"></i>
+                        <span class="brand-text">FinanceWise</span>
+                    </div>
+                    <p>Empowering youth with financial literacy for a better future</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="#">Budgeting</a></li>
+                            <li><a href="#">Saving</a></li>
+                            <li><a href="#">Investing</a></li>
+                            <li><a href="#">Credit</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Tools</h4>
+                        <ul>
+                            <li><a href="#">Simulator</a></li>
+                            <li><a href="#">AI Advisor</a></li>
+                            <li><a href="#">Calculator</a></li>
+                            <li><a href="#">Tracker</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Welcome Back</h3>
+                <button class="close-btn" id="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Sign In</button>
+                </form>
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="#" id="signup-link">Sign up</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/simulator.js"></script>
+</body>
+</html>
